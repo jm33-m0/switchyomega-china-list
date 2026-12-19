@@ -295,7 +295,6 @@ https://8.8.8.8/dns-query
 [/0123.xin/]114.114.114.114
 [/0123456789.com/]114.114.114.114
 [/0123f.xin/]114.114.114.114
-[/0127.xin/]114.114.114.114
 [/0135135.com/]114.114.114.114
 [/01368.com/]114.114.114.114
 [/0138.com/]114.114.114.114
@@ -379,7 +378,6 @@ https://8.8.8.8/dns-query
 [/021zsb.com/]114.114.114.114
 [/022003.com/]114.114.114.114
 [/0222.xin/]114.114.114.114
-[/0229.xin/]114.114.114.114
 [/022china.com/]114.114.114.114
 [/022meishu.com/]114.114.114.114
 [/022s.com/]114.114.114.114
@@ -987,9 +985,7 @@ https://8.8.8.8/dns-query
 [/096.xin/]114.114.114.114
 [/0962xb24260.xin/]114.114.114.114
 [/0972xxg.com/]114.114.114.114
-[/0979.xin/]114.114.114.114
 [/0991dj.com/]114.114.114.114
-[/0992.cc/]114.114.114.114
 [/09aag016266.xin/]114.114.114.114
 [/09e12x16370.xin/]114.114.114.114
 [/09game.com/]114.114.114.114
@@ -6628,7 +6624,6 @@ https://8.8.8.8/dns-query
 [/69fd4a3dbd02f66c.com/]114.114.114.114
 [/69g.com/]114.114.114.114
 [/69mok.com/]114.114.114.114
-[/69shu.org/]114.114.114.114
 [/69shuba.cc/]114.114.114.114
 [/69tianqi.com/]114.114.114.114
 [/69xiu.com/]114.114.114.114
@@ -6925,7 +6920,6 @@ https://8.8.8.8/dns-query
 [/76642464.cfd/]114.114.114.114
 [/766vd.com/]114.114.114.114
 [/7676.com/]114.114.114.114
-[/767qkdj34u.com/]114.114.114.114
 [/767stock.com/]114.114.114.114
 [/76868.com/]114.114.114.114
 [/7688.net/]114.114.114.114
@@ -13296,7 +13290,6 @@ https://8.8.8.8/dns-query
 [/baoguangtai.com/]114.114.114.114
 [/baohanghr.com/]114.114.114.114
 [/baohebao.com/]114.114.114.114
-[/baohongbao.net/]114.114.114.114
 [/baohuagroup.com/]114.114.114.114
 [/baohuatravel.com/]114.114.114.114
 [/baohuaxia.com/]114.114.114.114
@@ -16312,7 +16305,6 @@ https://8.8.8.8/dns-query
 [/broadskytech.com/]114.114.114.114
 [/broadview-auto.com/]114.114.114.114
 [/broccoli.hk/]114.114.114.114
-[/brochef.com/]114.114.114.114
 [/bronzesoft.com/]114.114.114.114
 [/broqiang.com/]114.114.114.114
 [/brosmed.com/]114.114.114.114
@@ -21066,7 +21058,6 @@ https://8.8.8.8/dns-query
 [/chuangxinapi.com/]114.114.114.114
 [/chuangxinoa.com/]114.114.114.114
 [/chuangxuan.xyz/]114.114.114.114
-[/chuangyebaba.com/]114.114.114.114
 [/chuangyehai.com/]114.114.114.114
 [/chuangyejia.com/]114.114.114.114
 [/chuangyetv.com/]114.114.114.114
@@ -26024,7 +26015,6 @@ https://8.8.8.8/dns-query
 [/daqihui.com/]114.114.114.114
 [/daqing8080.com/]114.114.114.114
 [/daqinnc.com/]114.114.114.114
-[/daqiso.com/]114.114.114.114
 [/daqizhong.com/]114.114.114.114
 [/daqo.com/]114.114.114.114
 [/daqqd.com/]114.114.114.114
@@ -26854,7 +26844,6 @@ https://8.8.8.8/dns-query
 [/devotiongroup.com/]114.114.114.114
 [/devourad.com/]114.114.114.114
 [/devsapp.net/]114.114.114.114
-[/devsiki.com/]114.114.114.114
 [/devskyr.com/]114.114.114.114
 [/devui.design/]114.114.114.114
 [/devusa.djicdn.com/]114.114.114.114
@@ -29964,7 +29953,6 @@ https://8.8.8.8/dns-query
 [/ecnu.net/]114.114.114.114
 [/ecnuas.com/]114.114.114.114
 [/ecnudec.com/]114.114.114.114
-[/eco-seavol.com/]114.114.114.114
 [/eco-system.xyz/]114.114.114.114
 [/ecodreamers.com/]114.114.114.114
 [/ecoland-plan.com/]114.114.114.114
@@ -30842,7 +30830,6 @@ https://8.8.8.8/dns-query
 [/eonun.com/]114.114.114.114
 [/eoof.net/]114.114.114.114
 [/eooioo.com/]114.114.114.114
-[/eoopoo.com/]114.114.114.114
 [/eooqoo.com/]114.114.114.114
 [/eoouoo.com/]114.114.114.114
 [/eoovoo.com/]114.114.114.114
@@ -35680,6 +35667,7 @@ https://8.8.8.8/dns-query
 [/geoidc.com/]114.114.114.114
 [/geolong.com/]114.114.114.114
 [/geometryauto.com/]114.114.114.114
+[/geometryworkshopgames.com/]114.114.114.114
 [/geons.host/]114.114.114.114
 [/geosheen.com/]114.114.114.114
 [/geospatialsmart.com/]114.114.114.114
@@ -35740,7 +35728,6 @@ https://8.8.8.8/dns-query
 [/gexiaocloud.com/]114.114.114.114
 [/gexinda.com/]114.114.114.114
 [/gexing.com/]114.114.114.114
-[/gexing.me/]114.114.114.114
 [/gexings.com/]114.114.114.114
 [/gexingshuo.com/]114.114.114.114
 [/gexingzipai.com/]114.114.114.114
@@ -41104,7 +41091,6 @@ https://8.8.8.8/dns-query
 [/hao7188.com/]114.114.114.114
 [/hao76.com/]114.114.114.114
 [/hao774.com/]114.114.114.114
-[/haoad.org/]114.114.114.114
 [/haoamc.com/]114.114.114.114
 [/haoappa.com/]114.114.114.114
 [/haoayi.xyz/]114.114.114.114
@@ -41245,7 +41231,6 @@ https://8.8.8.8/dns-query
 [/haomaizhizao.com/]114.114.114.114
 [/haomaku.com/]114.114.114.114
 [/haomei-alu.com/]114.114.114.114
-[/haomenke.com/]114.114.114.114
 [/haomifi.com/]114.114.114.114
 [/haomingguan.com/]114.114.114.114
 [/haomo-tech.com/]114.114.114.114
@@ -42698,7 +42683,6 @@ https://8.8.8.8/dns-query
 [/heygears.com/]114.114.114.114
 [/heyi.com/]114.114.114.114
 [/heyiguoyuan.com/]114.114.114.114
-[/heyimiao.com/]114.114.114.114
 [/heyingcn.com/]114.114.114.114
 [/heyingedu.com/]114.114.114.114
 [/heyinshiliu.com/]114.114.114.114
@@ -47872,7 +47856,6 @@ https://8.8.8.8/dns-query
 [/ieepa.org/]114.114.114.114
 [/ieevchina.com/]114.114.114.114
 [/iefang.com/]114.114.114.114
-[/iefans.net/]114.114.114.114
 [/ieforever.com/]114.114.114.114
 [/iegcom.com/]114.114.114.114
 [/iegourl.com/]114.114.114.114
@@ -50965,7 +50948,6 @@ https://8.8.8.8/dns-query
 [/jianpeicn.com/]114.114.114.114
 [/jianpian.info/]114.114.114.114
 [/jianpu.net/]114.114.114.114
-[/jianpu6.com/]114.114.114.114
 [/jianpu8.com/]114.114.114.114
 [/jianpu99.net/]114.114.114.114
 [/jianq.com/]114.114.114.114
@@ -52811,7 +52793,6 @@ https://8.8.8.8/dns-query
 [/joyi.com/]114.114.114.114
 [/joyinchem.com/]114.114.114.114
 [/joying.com/]114.114.114.114
-[/joyingbox.com/]114.114.114.114
 [/joyingtrip.com/]114.114.114.114
 [/joyinpharma.com/]114.114.114.114
 [/joyintour.com/]114.114.114.114
@@ -53257,7 +53238,6 @@ https://8.8.8.8/dns-query
 [/jskuajing.com/]114.114.114.114
 [/jskunquan.com/]114.114.114.114
 [/jskwt.com/]114.114.114.114
-[/jskxjl.com/]114.114.114.114
 [/jslcjt.com/]114.114.114.114
 [/jsldweb.com/]114.114.114.114
 [/jsldxcl.com/]114.114.114.114
@@ -55690,7 +55670,6 @@ https://8.8.8.8/dns-query
 [/kkkwww.com/]114.114.114.114
 [/kkkxj.com/]114.114.114.114
 [/kklxj.com/]114.114.114.114
-[/kkmar.com/]114.114.114.114
 [/kkmh.com/]114.114.114.114
 [/kkmicro.com/]114.114.114.114
 [/kkmm.com/]114.114.114.114
@@ -59685,7 +59664,6 @@ https://8.8.8.8/dns-query
 [/loodd.com/]114.114.114.114
 [/looeen.com/]114.114.114.114
 [/looeo.com/]114.114.114.114
-[/looeoo.com/]114.114.114.114
 [/loogoo.com/]114.114.114.114
 [/loohuo.com/]114.114.114.114
 [/looioo.com/]114.114.114.114
@@ -66895,7 +66873,6 @@ https://8.8.8.8/dns-query
 [/nnwb.com/]114.114.114.114
 [/nnwhg.com/]114.114.114.114
 [/nnwilking.com/]114.114.114.114
-[/nnwitkey.com/]114.114.114.114
 [/nnwk.net/]114.114.114.114
 [/nnwow.com/]114.114.114.114
 [/nnwrxd.com/]114.114.114.114
@@ -70131,7 +70108,6 @@ https://8.8.8.8/dns-query
 [/ponytestsz.com/]114.114.114.114
 [/pooban.com/]114.114.114.114
 [/pooeoo.com/]114.114.114.114
-[/poofoo.com/]114.114.114.114
 [/pooioo.com/]114.114.114.114
 [/pook.com/]114.114.114.114
 [/pookcdn.com/]114.114.114.114
@@ -70518,7 +70494,6 @@ https://8.8.8.8/dns-query
 [/psb888.com/]114.114.114.114
 [/psbc-ubank.com/]114.114.114.114
 [/psbc.com/]114.114.114.114
-[/psc4d.com/]114.114.114.114
 [/pscddos.com/]114.114.114.114
 [/psd1403.com/]114.114.114.114
 [/psd8.com/]114.114.114.114
@@ -71681,7 +71656,6 @@ https://8.8.8.8/dns-query
 [/qijishu.com/]114.114.114.114
 [/qijiyun.vip/]114.114.114.114
 [/qijizuopin.com/]114.114.114.114
-[/qijuan.com/]114.114.114.114
 [/qijucn.com/]114.114.114.114
 [/qikan.com/]114.114.114.114
 [/qikanchina.com/]114.114.114.114
@@ -71807,7 +71781,6 @@ https://8.8.8.8/dns-query
 [/qingguo.com/]114.114.114.114
 [/qinghaigames.com/]114.114.114.114
 [/qinghaihuaer.com/]114.114.114.114
-[/qinghe-sh.com/]114.114.114.114
 [/qinghe.tv/]114.114.114.114
 [/qinghedaxue.com/]114.114.114.114
 [/qinghua.cc/]114.114.114.114
@@ -73529,6 +73502,7 @@ https://8.8.8.8/dns-query
 [/radleybagssaleuk.org/]114.114.114.114
 [/radnova.com/]114.114.114.114
 [/rafflesmedicalchina.com/]114.114.114.114
+[/ragbear.com/]114.114.114.114
 [/ragdgs.com/]114.114.114.114
 [/rahisystems-cn.com/]114.114.114.114
 [/raidc.com/]114.114.114.114
@@ -78510,7 +78484,6 @@ https://8.8.8.8/dns-query
 [/shoplazza.com/]114.114.114.114
 [/shopnc.net/]114.114.114.114
 [/shoppkk.com/]114.114.114.114
-[/shopplus.vip/]114.114.114.114
 [/shoprobam.com/]114.114.114.114
 [/shopscrm.com/]114.114.114.114
 [/shopss.com/]114.114.114.114
@@ -89965,7 +89938,6 @@ https://8.8.8.8/dns-query
 [/voxlearning.com/]114.114.114.114
 [/voxpie.com/]114.114.114.114
 [/voycn.com/]114.114.114.114
-[/vp6.co/]114.114.114.114
 [/vpabrand.com/]114.114.114.114
 [/vpal.com/]114.114.114.114
 [/vpalstatic.com/]114.114.114.114
@@ -92148,6 +92120,7 @@ https://8.8.8.8/dns-query
 [/whmxrj.com/]114.114.114.114
 [/whmylike.cc/]114.114.114.114
 [/whmzkf.com/]114.114.114.114
+[/whmzwltech.com/]114.114.114.114
 [/whnewcando.com/]114.114.114.114
 [/whnfc.com/]114.114.114.114
 [/whnyd.com/]114.114.114.114
@@ -99878,7 +99851,6 @@ https://8.8.8.8/dns-query
 [/yijia5.com/]114.114.114.114
 [/yijiakao.com/]114.114.114.114
 [/yijian-app.com/]114.114.114.114
-[/yijian119.com/]114.114.114.114
 [/yijianjiexi.com/]114.114.114.114
 [/yijianlogo.com/]114.114.114.114
 [/yijianqutu.com/]114.114.114.114
@@ -103842,7 +103814,6 @@ https://8.8.8.8/dns-query
 [/zeruns.com/]114.114.114.114
 [/zerustech.com/]114.114.114.114
 [/zesee.com/]114.114.114.114
-[/zeshengproject.com/]114.114.114.114
 [/zeshengshun.online/]114.114.114.114
 [/zeshengtecphar.com/]114.114.114.114
 [/zesidasi.com/]114.114.114.114
@@ -106951,6 +106922,7 @@ https://8.8.8.8/dns-query
 [/zp515.com/]114.114.114.114
 [/zparking-tech.com/]114.114.114.114
 [/zpascal.net/]114.114.114.114
+[/zpath.vip/]114.114.114.114
 [/zpb365.com/]114.114.114.114
 [/zpc-cn.com/]114.114.114.114
 [/zpcdi.com/]114.114.114.114
